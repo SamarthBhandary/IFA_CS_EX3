@@ -1,5 +1,5 @@
 # Group 4 - Samarth Bhandary, Naeun Kim, Chantal Franke
-# IFA - Complex Systems: Excercise 2, Homework 1
+# IFA - Complex Systems: Excercise 3, Homework 2
 
 import numpy as np
 
